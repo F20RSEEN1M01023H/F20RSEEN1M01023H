@@ -1,25 +1,99 @@
-# Hi, I'm Engr.Muhammad Hammad Ashraf 👋
-
-🎓 Software Engineering Graduate | ⚛️ React Developer | 🚀 Future Full-Stack Engineer
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=220&section=header&text=Muhammad%20Hammad%20Ashraf&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=MERN%20Stack%20Developer&descSize=20&descAlignY=58" alt="Header" />
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=500&lines=React+Developer;Software+Engineering+Graduate;Frontend+Enthusiast;Future+Full+Stack+Engineer" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=MERN+Stack+Developer;React.js+and+Next.js+Engineer;Node.js+%2B+Express.js+%2B+MongoDB;Real-Time+Apps+with+WebSockets+and+WebRTC;Redis+%2B+BullMQ+%2B+PostgreSQL+%2B+Supabase" alt="Typing Animation" />
+</p>
+
+<p align="center">
+  <a href="https://hammad-s-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00F7FF?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
+  <a href="mailto:hammadchoudharyy@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://github.com/F20RSEEN1M01023H"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://komarev.com/ghpvc/?username=F20RSEEN1M01023H&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
 
 ---
 
-## 🛠️ Tech Skills
+## 👨‍💻 About Me
 
+- 🎓 **Engr. Muhammad Hammad Ashraf**, BS Software Engineering graduate from Islamia University of Bahawalpur
+- 💼 Currently working as a **MERN Stack Developer** at **VirtueNetz**
+- ⚛️ 2+ years of hands-on **React.js** experience, with strong backend skills in **Node.js, Express.js, MongoDB and PostgreSQL**
+- 🔐 I build secure REST APIs, real-time features and payment integrations
+- 👥 Led a React.js team, ran code reviews and presented client demos
+- 🏅 Google AI Essentials Certificate (Coursera)
+- 📍 Lahore, Pakistan
+- 🌍 Open to MERN Stack and full-stack opportunities and collaborations
+- 📫 Reach me at: **hammadchoudharyy@gmail.com**
+
+---
+
+## 🛠️ Tech Stack
+
+<h3 align="center">MERN Stack</h3>
 <p align="center">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express.js" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
 </p>
+
+<h3 align="center">Frontend</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap&logoColor=white" alt="Bootstrap" />
+  <img src="https://img.shields.io/badge/Redux_Toolkit-764ABC?style=for-the-badge&logo=redux&logoColor=white" alt="Redux Toolkit" />
+</p>
+
+<h3 align="center">Backend and Real-Time</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/WebSockets-010101?style=for-the-badge&logo=socketdotio&logoColor=white" alt="WebSockets" />
+  <img src="https://img.shields.io/badge/WebRTC-333333?style=for-the-badge&logo=webrtc&logoColor=white" alt="WebRTC" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/BullMQ-E0234E?style=for-the-badge" alt="BullMQ" />
+  <img src="https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/Payment_Integration-635BFF?style=for-the-badge" alt="Payment Integration" />
+</p>
+
+<h3 align="center">Databases</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" alt="MongoDB" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
+</p>
+
+<h3 align="center">Libraries and Tools</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
+  <img src="https://img.shields.io/badge/TypeORM-E83524?style=for-the-badge" alt="TypeORM" />
+  <img src="https://img.shields.io/badge/Joi-0080FF?style=for-the-badge" alt="Joi" />
+  <img src="https://img.shields.io/badge/bcrypt-004A8F?style=for-the-badge" alt="bcrypt" />
+  <img src="https://img.shields.io/badge/Multer-FF6600?style=for-the-badge" alt="Multer" />
+  <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+---
+
+## 🚀 What I Build
+
+| Area               | What I do                                                                                 |
+| ------------------ | ----------------------------------------------------------------------------------------- |
+| 🔐 Secure APIs     | REST APIs with Node.js, Express.js, JWT authentication, bcrypt hashing and Joi validation |
+| ⚡ Real-Time       | Live features with WebSockets and WebRTC                                                  |
+| 🧵 Background Jobs | Queues and caching with BullMQ and Redis                                                  |
+| 💳 Payments        | Payment method integrations for web applications                                          |
+| 🌐 Full-Stack Apps | React.js and Next.js frontends backed by MongoDB, PostgreSQL and Supabase                 |
 
 ---
 
@@ -28,14 +102,13 @@
 <p align="center">
   <img src="./screencapture-localhost-5173-2025-11-17-15_26_14.png" width="450" />
   <img src="./screenshot1.png" width="450" />
+</p>
+<p align="center">
   <img src="./screenshot2.png" width="450" />
-</p>
-<p align="center">
-  
   <img src="./screenshot3.png" width="450" />
-  <img src="./screencapture-localhost-5173-2025-11-23-18_46_55.png" width="450" />
 </p>
 <p align="center">
+  <img src="./screencapture-localhost-5173-2025-11-23-18_46_55.png" width="450" />
   <img src="./screenshot6.png" width="450" />
 </p>
 
@@ -44,8 +117,12 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=F20RSEEN1M01023H&show_icons=true&theme=tokyonight" alt="Hami's GitHub stats" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=F20RSEEN1M01023H&layout=compact&theme=tokyonight" alt="Top Languages" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=F20RSEEN1M01023H&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="170" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=F20RSEEN1M01023H&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="170" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=F20RSEEN1M01023H&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 ---
@@ -58,28 +135,36 @@
 
 ---
 
-## 👀 Visitors Count
+## 🐍 Contribution Snake
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=F20RSEEN1M01023H&label=Profile+Views&color=blue&style=flat" alt="Profile Views Counter" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/F20RSEEN1M01023H/F20RSEEN1M01023H/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/F20RSEEN1M01023H/F20RSEEN1M01023H/output/github-snake.svg" />
+    <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/F20RSEEN1M01023H/F20RSEEN1M01023H/output/github-snake.svg" />
+  </picture>
 </p>
 
 ---
 
-## 🌱 Currently Learning
+## 🌱 Always Learning
 
-- Full-Stack Development (Node.js, Express.js, MongoDB)
-- Advanced React & Performance Optimization
-
----
-
-## 👨‍💻 About Me
-
-- 🎓 Graduated in **Software Engineering**
-- 💻 Building projects daily to sharpen my **React & Web Development** skills
-- 🌍 Open to collaborations on **React projects**
-- 📫 Reach me at: **hammadchoudharyy@gmail.com**
+- Advanced React and Next.js performance optimization
+- Scalable backend architecture with Node.js, Redis and PostgreSQL
 
 ---
 
-⭐ _Always learning, always building!_
+## 🤝 Let's Connect
+
+I'm open to MERN Stack and full-stack opportunities.
+
+- 📧 Email: [hammadchoudharyy@gmail.com](mailto:hammadchoudharyy@gmail.com)
+- 🌐 Portfolio: [hammad-s-portfolio.vercel.app](https://hammad-s-portfolio.vercel.app)
+
+<p align="center">
+  <b>⭐ Always learning, always building!</b>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=120&section=footer" alt="Footer" />
+</p>
