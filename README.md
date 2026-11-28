@@ -1,35 +1,54 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=220&section=header&text=Muhammad%20Hammad%20Ashraf&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=MERN%20Stack%20Developer&descSize=20&descAlignY=58" alt="Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20&height=230&section=header&text=Muhammad%20Hammad%20Ashraf&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=MERN%20Stack%20Developer&descSize=20&descAlignY=58" alt="Header" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=700&lines=MERN+Stack+Developer;React.js+and+Next.js+Engineer;Node.js+%2B+Express.js+%2B+MongoDB;Real-Time+Apps+with+WebSockets+and+WebRTC;Redis+%2B+BullMQ+%2B+PostgreSQL+%2B+Supabase" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F7FF&center=true&vCenter=true&width=760&lines=MERN+Stack+Developer;React.js+and+Next.js+Engineer;Node.js+%2B+Express.js+%2B+MongoDB;Real-Time+Apps+with+WebSockets+and+WebRTC;Redis+%2B+BullMQ+%2B+PostgreSQL+%2B+Supabase;Containerized+with+Docker" alt="Typing Animation" />
 </p>
 
 <p align="center">
   <a href="https://hammad-s-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00F7FF?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio" /></a>
   <a href="mailto:hammadchoudharyy@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <a href="https://github.com/F20RSEEN1M01023H"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <img src="https://img.shields.io/badge/Open_to-Opportunities-2ea44f?style=for-the-badge" alt="Open to opportunities" />
   <img src="https://komarev.com/ghpvc/?username=F20RSEEN1M01023H&label=Profile+Views&color=0e75b6&style=for-the-badge" alt="Profile Views" />
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,20&height=3&section=header" width="100%" alt="divider" />
 
 ## 👨‍💻 About Me
 
-- 🎓 **Engr. Muhammad Hammad Ashraf**, BS Software Engineering graduate from Islamia University of Bahawalpur
-- 💼 Currently working as a **MERN Stack Developer** at **VirtueNetz**
+```js
+const hammad = {
+  name: 'Engr. Muhammad Hammad Ashraf',
+  role: 'MERN Stack Developer',
+  company: 'VirtueNetz',
+  location: 'Lahore, Pakistan',
+  education: 'BS Software Engineering, Islamia University of Bahawalpur',
+  certification: 'Google AI Essentials (Coursera)',
+  stack: ['MongoDB', 'Express.js', 'React.js', 'Node.js', 'Next.js', 'TypeScript'],
+  backend: ['Redis', 'BullMQ', 'WebSockets', 'WebRTC', 'JWT', 'Payments'],
+  databases: ['MongoDB', 'PostgreSQL', 'Supabase'],
+  devops: ['Docker', 'Git', 'GitHub'],
+  openToWork: true,
+  motto: 'Always learning, always building!',
+};
+```
+
+- 💼 Working as a **MERN Stack Developer** at **VirtueNetz**
 - ⚛️ 2+ years of hands-on **React.js** experience, with strong backend skills in **Node.js, Express.js, MongoDB and PostgreSQL**
 - 🔐 I build secure REST APIs, real-time features and payment integrations
+- 🐳 I containerize applications with **Docker**
 - 👥 Led a React.js team, ran code reviews and presented client demos
-- 🏅 Google AI Essentials Certificate (Coursera)
-- 📍 Lahore, Pakistan
-- 🌍 Open to MERN Stack and full-stack opportunities and collaborations
 - 📫 Reach me at: **hammadchoudharyy@gmail.com**
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,20&height=3&section=header" width="100%" alt="divider" />
 
 ## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs,nextjs,ts,js,html,css,tailwind,redux,postgres,supabase,redis,docker,git,github,postman,vite&perline=10&theme=dark" alt="Skill icons" />
+</p>
 
 <h3 align="center">MERN Stack</h3>
 <p align="center">
@@ -69,21 +88,26 @@
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
 </p>
 
-<h3 align="center">Libraries and Tools</h3>
+<h3 align="center">DevOps and Tools</h3>
+<p align="center">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" />
+</p>
+
+<h3 align="center">Libraries</h3>
 <p align="center">
   <img src="https://img.shields.io/badge/Mongoose-880000?style=for-the-badge&logo=mongoose&logoColor=white" alt="Mongoose" />
   <img src="https://img.shields.io/badge/TypeORM-E83524?style=for-the-badge" alt="TypeORM" />
   <img src="https://img.shields.io/badge/Joi-0080FF?style=for-the-badge" alt="Joi" />
   <img src="https://img.shields.io/badge/bcrypt-004A8F?style=for-the-badge" alt="bcrypt" />
   <img src="https://img.shields.io/badge/Multer-FF6600?style=for-the-badge" alt="Multer" />
-  <img src="https://img.shields.io/badge/Axios-5A29E4?style=for-the-badge&logo=axios&logoColor=white" alt="Axios" />
-  <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
-  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,20&height=3&section=header" width="100%" alt="divider" />
 
 ## 🚀 What I Build
 
@@ -93,9 +117,10 @@
 | ⚡ Real-Time       | Live features with WebSockets and WebRTC                                                  |
 | 🧵 Background Jobs | Queues and caching with BullMQ and Redis                                                  |
 | 💳 Payments        | Payment method integrations for web applications                                          |
+| 🐳 Containers      | Applications packaged and run with Docker                                                 |
 | 🌐 Full-Stack Apps | React.js and Next.js frontends backed by MongoDB, PostgreSQL and Supabase                 |
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,20&height=3&section=header" width="100%" alt="divider" />
 
 ## 📸 My Work Showcase
 
@@ -112,7 +137,7 @@
   <img src="./screenshot6.png" width="450" />
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,20&height=3&section=header" width="100%" alt="divider" />
 
 ## 📊 GitHub Stats
 
@@ -125,15 +150,18 @@
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=F20RSEEN1M01023H&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
----
+<h3 align="center">🏆 Trophies</h3>
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=F20RSEEN1M01023H&theme=tokyonight&no-frame=true&no-bg=true&row=1&column=7" alt="GitHub Trophies" />
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,20&height=3&section=header" width="100%" alt="divider" />
 
 ## 📈 Contribution Graph
 
 <p align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=F20RSEEN1M01023H&theme=tokyo-night&hide_border=true" alt="GitHub Contribution Graph" />
 </p>
-
----
 
 ## 🐍 Contribution Snake
 
@@ -145,14 +173,19 @@
   </picture>
 </p>
 
----
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=12,14,20&height=3&section=header" width="100%" alt="divider" />
+
+## 💬 Quote of the Moment
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random dev quote" />
+</p>
 
 ## 🌱 Always Learning
 
 - Advanced React and Next.js performance optimization
 - Scalable backend architecture with Node.js, Redis and PostgreSQL
-
----
+- Production-ready deployments with Docker
 
 ## 🤝 Let's Connect
 
